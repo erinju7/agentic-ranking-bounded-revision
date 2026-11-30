@@ -1,8 +1,5 @@
 # Anchor-and-Edit: Bounded Revision for Agentic Document Ranking
 
-**MSc dissertation, UCL Department of Computer Science (MSc AI for Sustainable Development), September 2026**
-Erin Ju · Supervisor: Andrea Karlova
-
 📄 **[Read the full dissertation (PDF)](report/Erin_Ju_MSc_Dissertation_Anchor_and_Edit.pdf)**
 
 ---
