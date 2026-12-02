@@ -55,7 +55,7 @@ Full results, statistical tests, error analysis, cost profile and limitations ar
 ```
 report/    final dissertation (PDF)
 figures/   key result figures used in this README
-scripts/   experiment code behind the reported results (runners, model clients, scorers, analyses)
+scripts/   experiment code behind the reported results; see scripts/README.md for an index by category
 docs/      competing hypotheses design, freeze notes, pre-registration, cross-study summary
 archive/   earlier exploratory work, retained for provenance (not part of the reported results)
 ```

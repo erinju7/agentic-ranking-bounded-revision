@@ -134,17 +134,18 @@ Three calls: **A1** and **A2** identical to C; **A3 coordinator (anchor variant)
   per-query reciprocal rank for MRR. **No samples removed; contestable gold labels retained.**
 
 ## 9. Reproduction
+This is the original frozen pipeline on the earlier reference backbone. Steps 2, 3 and 5 are now in `archive/`; the reported results use `scripts/bright_clean_split.py` on the pinned backbone (see §5).
 ```
 # 1. pools + baseline (System A), freezes pools.json
 venv/bin/python scripts/bright_hardpool_baseline.py
 # 2. System C
-venv/bin/python scripts/bright_competing_hypotheses.py
+venv/bin/python archive/scripts/bright_competing_hypotheses.py
 # 3. System D (final)
-venv/bin/python scripts/bright_ch_anchor.py
+venv/bin/python archive/scripts/bright_ch_anchor.py
 # 4. System B on frozen pool + latency/cost probe
 venv/bin/python scripts/bright_finalize_measure.py
 # 5. final table + statistics
-venv/bin/python scripts/bright_final_stats.py
+venv/bin/python archive/scripts/bright_final_stats.py
 ```
 Environment: project venv (Python 3.11); `GROQ_API_KEY`/`GOOGLE_API_KEY` from `.env`
 (whitespace-trimmed loader). Dataset-gating scripts (`archive/scripts/bright_mvp.py`, closed-book probe)
