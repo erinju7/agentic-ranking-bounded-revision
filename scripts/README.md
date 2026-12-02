@@ -21,7 +21,6 @@ All scripts live in this one folder because they import each other by module nam
 |---|---|
 | `bright_backbone.py` | Prompts for A (single pass) and D (anchor and edit), the Claude client, ranking repair and statistics helpers |
 | `bright_finalize_measure.py` | Prompts for B (concept first) and C (alternative interpretation) |
-| `bright_backbone_bc.py` | Adds B and C to the backbone comparison |
 | `bright_clean_split.py` | **Main runner**: A/B/C/D on any domain and backbone, with failure logging, complete case analysis and model version capture |
 
 **Baselines**

@@ -64,7 +64,6 @@ archive/   earlier exploratory work, retained for provenance (not part of the re
 
 **Study 1: BRIGHT reranking (public benchmark)**
 - `scripts/bright_backbone.py`: A/D prompts and pool loading for BRIGHT.
-- `scripts/bright_backbone_bc.py`: adds the B and C arms.
 - `scripts/bright_clean_split.py`: parity clean A/B/C/D on any domain or backbone.
 - `scripts/panel_ad.py`: cross model A/D panel (open models via the OpenAI compatible client).
 - `scripts/bright_bm25_baseline.py`, `scripts/bright_crossencoder_baseline.py`: reference lexical and neural rerankers.
