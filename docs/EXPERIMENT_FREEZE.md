@@ -147,7 +147,7 @@ venv/bin/python scripts/bright_finalize_measure.py
 venv/bin/python scripts/bright_final_stats.py
 ```
 Environment: project venv (Python 3.11); `GROQ_API_KEY`/`GOOGLE_API_KEY` from `.env`
-(whitespace-trimmed loader). Dataset-gating scripts (`bright_mvp.py`, closed-book probe)
+(whitespace-trimmed loader). Dataset-gating scripts (`archive/scripts/bright_mvp.py`, closed-book probe)
 document how the benchmark was accepted.
 
 ## 10. Provenance of the design

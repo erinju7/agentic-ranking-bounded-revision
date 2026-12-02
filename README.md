@@ -55,10 +55,9 @@ Full results, statistical tests, error analysis, cost profile and limitations ar
 ```
 report/    final dissertation (PDF)
 figures/   key result figures used in this README
-scripts/   all experiment code (runners, model clients, scorers)
-configs/   experiment configuration
-docs/      experiment design, competing hypotheses design, freeze notes,
-           pre-registration, cross-study summary
+scripts/   experiment code behind the reported results (runners, model clients, scorers, analyses)
+docs/      competing hypotheses design, freeze notes, pre-registration, cross-study summary
+archive/   earlier exploratory work, retained for provenance (not part of the reported results)
 ```
 
 ## Key scripts
@@ -115,7 +114,7 @@ OAI_API_KEY_ENV=TOGETHER_API_KEY
 
 The **dissertation pipeline** is the set of scripts under *Key scripts* above (BRIGHT `bright_*` reranking and baselines, `panel_ad.py`, and the `study2_*` / `score_study2_*` matching and scoring). These produce the reported Study 1 and Study 2 results.
 
-Other files are **earlier exploratory work retained for provenance** and are **not** part of the reported results: the `rq2_*` architecture scripts, the CORDIS data utilities (`clean_cordis_data.py`, `cordis_tfidf_poc.py`, `configs/experiment_config.json`), the LangGraph / FastAPI prototypes (`rq2_single_agent_langgraph_baseline.py`, `retrieval_api.py`), the TREC CT probes, and the early BRIGHT MVPs (`bright_mvp.py`, `bright_concept_mvp.py`). They may use different datasets, models or heavier dependencies. `docs/EXPERIMENT_FREEZE.md` documents the frozen, model independent inputs (§§1–4); §5 records the final backbone.
+Earlier exploratory work is kept in **`archive/`** for provenance and is **not** part of the reported results: the `rq1_*` / `rq2_*` architecture experiments on Horizon 2020 call matching, the CORDIS and EU Funding & Tenders data utilities, the LangGraph and FastAPI retrieval prototypes, the TREC Clinical Trials and MuSiQue probes, and the early BRIGHT proof of concept scripts. These files were moved without modification, so their relative paths and imports assume the original `scripts/` location. `docs/EXPERIMENT_FREEZE.md` documents the frozen, model independent inputs (§§1–4); §5 records the final backbone.
 
 ## Citation
 
